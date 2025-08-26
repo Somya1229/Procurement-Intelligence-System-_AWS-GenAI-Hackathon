@@ -1,0 +1,26 @@
+====== result2..json ======
+
+## ACTA DE RECEPCION DE SOBRES DE PROPUESTAS Y OTORGAMIENTO DE LA BUENA PRO DE LA: ADJUDICACION DE DIRECTA SELECTIVA POR SUBASTA INVERSA ELECTRONICA N° 002-2015-CEP/MDY
+
+PRIMERA CONVOCATORIA
+
+ADQUISICION DE 4300 BOLSAS DE CEMENTO PORTLAND TIPO I PARA EJECUCION DE LA OBRA "MEJORAMIENTO DE PISTAS Y VEREDAS CDRS. 1 ,2,3 Y 4 DEL JR. SAN FABIAN, DISTRITO DE YAUYOS-JAUJA-JUNIN"
+
+En el distrito de Yauyos, Provincia de Jauja, Región Junin, reunidos en la Oficina de Logística de la Municipalidad, siendo las 15:00 horas del día Jueves 25 de Junio de 2015, se reunieron los Miembros del Comité Especial Permanente, designados mediante Resolución de Alcaldía Nº 24-2015-MDY, Tec. JUANA ANDREA BARDALES MADRID (DNI Nº 40867616)- Miembro Titular,  ING. JUAN IZARRA ARONES (DNI Nº 28602448)-Miembro Titular, Y Tec. NANCY ERLINDA MONGE DE ESPINOZA (DNI Nº 20738671)-Miembro Suplente, convocado de conformidad con el reglamento de la Ley De Contrataciones Del Estado,  dando cumplimiento al cronograma establecido, haciendo notar que para, el siguiente proceso se ha considerado 01 Item, el cual es:
+
+## ITEM I: ADQUISICION DE 4300 BOLSAS DE CEMENTO PORTLAND TIPO I PARA EJECUCION DE LA OBRA "MEJORAMIENTO DE PISTAS Y VEREDAS CDRS. 1, 2, 3 Y 4 DEL JR. SAN FABIAN, DISTRITO DE YAUYOS-JAUJA-JUNIN"
+
+ITEM I: ADQUISICION DE 4300 BOLSAS DE CEMENTO PORTLAND TIPO I PARA EJECUCION DE LA OBRA "MEJORAMIENTO DE PISTAS Y VEREDAS CDRS. 1 ,2,3 Y 4 DEL JR. SAN FABIAN, DISTRITO DE YAUYOS-JAUJA-JUNIN"
+
+El Comité Especial verificó que el monto propuesto se encuentre dentro de los límites establecidos en el Artículo 33° de la Ley de Contrataciones del Estado. A continuación se muestra el cuadro final con la sumatoria del puntaje resultante de la propuesta técnica y económica de los postores:
+
+| ITEM | DESCRIPCION | CANTIDAD | 
+| --- | --- | --- | 
+| I | ADQUISICION DE 4300 BOLSAS DE CEMENTO PORTLAND TIPO I PARA EJECUCION DE LA OBRA "MEJORAMIENTO DE PISTAS Y VEREDAS CDRS. 1,2,3 Y 4 DEL JR. SAN FABIAN, DISTRITO DE YAUYOS-JAUJA-JUNIN" | 4300 |
+
+|                 | PROPUESTA ECONOMICA         |       |
+|-----------------|-----------------------------|-------|
+| POSTOR          | MONTO                       | ORDEN DE PRELACION |
+| DISTRIBUIDORA CARRION SOCIEDAD ANONIMA CERRADA | 90,300.00                 | 1                |
+| QUISPE BERNAOLA IDONIO HECTOR | 90,300.00                   | 2                |
+| MADERAS Y MATERIALES DE CONSTRUCCION ALVAREZ RAMOS SOCIEDAD DE RESPONSABILIDAD LIMITADA | 90,300.00 | 3 |

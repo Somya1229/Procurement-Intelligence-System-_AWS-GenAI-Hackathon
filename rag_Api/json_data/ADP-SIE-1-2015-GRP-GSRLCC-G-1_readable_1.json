@@ -1,0 +1,157 @@
+{
+  "job_id": "561b82e7",
+  "filename": "ADP-SIE-1-2015-GRP-GSRLCC-G-1_readable_1.pdf",
+  "compilation_time": "2025-06-13 15:12:44.549466",
+  "total_pages": 2,
+  "total_components": 11,
+  "expected_components": 16,
+  "completeness": 0.6875,
+  "component_statistics": {
+    "text": 8,
+    "table": 2,
+    "image": 0,
+    "header": 1,
+    "footer": 0
+  },
+  "average_confidence": 0.9527272727272726,
+  "pages": [
+    {
+      "page_number": 1,
+      "component_count": 11,
+      "components": [
+        {
+          "component_id": "1_0",
+          "type": "header",
+          "content": "GOBIERNO REGIONAL PIURA\nGerencia Sub Regional Luciano Castillo Colonna",
+          "confidence": 0.98,
+          "bbox": [
+            10,
+            10,
+            800,
+            60
+          ]
+        },
+        {
+          "component_id": "1_1",
+          "type": "text",
+          "content": "\"AÑO DE DIVERSIFICACION PRODUCTIVA Y FORTALECIMIENTO DE LA EDUCACION\"",
+          "confidence": 0.95,
+          "bbox": [
+            10,
+            70,
+            800,
+            90
+          ]
+        },
+        {
+          "component_id": "1_2",
+          "type": "text",
+          "content": "ACTA DE EVALUACIÓN DE PROPUESTAS Y OTORGAMIENTO DE LA BUENA PRO\nADJUDICACIÓN DIRECTA PUBLICA POR SUBASTA INVERSA ELECTRONICA N° 001-2015/GRP-GSRLCC-G, PRIMERA CONVOCATORIA",
+          "confidence": 0.97,
+          "bbox": [
+            10,
+            100,
+            800,
+            140
+          ]
+        },
+        {
+          "component_id": "1_3",
+          "type": "text",
+          "content": "\"SUMINISTRO DIARIO DE COMBUSTIBLE PARA EL POOL VEHICULAR DE LA GSRLCC AÑO 2015-2016\"",
+          "confidence": 0.96,
+          "bbox": [
+            10,
+            150,
+            800,
+            170
+          ]
+        },
+        {
+          "component_id": "1_4",
+          "type": "text",
+          "content": "Siendo las Dos de la Tarde del día Veintinuo de Septiembre del 2015, se reunieron en el Auditorio de la Gerencia Sub Regional Luciano Castillo Colonna, para dar inicio al Acto de Evaluación del Sobre de Habilitación y Otorgamiento de la Buena Pro de la ADJUDICACIÓN DIRECTA PUBLICA POR SUBASTA INVERSA ELECTRONICA N° 001-2015/GRP-GSRLCC-G, PRIMERA CONVOCATORIA, \"SUMINISTRO DIARIO DE COMBUSTIBLE PARA EL POOL VEHICULAR DE LA GSRLCC AÑO 2015-2016\" por el valor referencial de Doscientos Dos Mil, Doscientos Setenta 20/100 Nuevos Soles (S/.202,270.20). El efecto se encuentra reunido el Comité Especial designado mediante Resolución Gerencial N° 220-2015/GOB.REG.PIURA-GSRLCC-G, de fecha 12 de Agosto del 2015, integrada por los siguientes profesionales:",
+          "confidence": 0.95,
+          "bbox": [
+            10,
+            180,
+            800,
+            300
+          ]
+        },
+        {
+          "component_id": "1_5",
+          "type": "text",
+          "content": "ING.CESAR AUGUSTO CORREA ATOCHE - Presidente Titular\nTec. JOSE ANTONIO CALOPINO MORE - Miembro Titular\nCPC. ROSA DEL PILAR YARLEQUE MORE - Miembro Titular",
+          "confidence": 0.93,
+          "bbox": [
+            10,
+            310,
+            800,
+            360
+          ]
+        },
+        {
+          "component_id": "1_6",
+          "type": "text",
+          "content": "El Presidente del Comité Especial inicia la reunión manifestando que de acuerdo al Acta de la Apertura de Propuestas y Periodo de Lances del Proceso de Selección N° ADP SIE-GRP-GSRLCC-G-1, de fecha 18 de Septiembre del 2015, y al haberse concluido la referida etapa, el Sistema Electrónico de Contrataciones del Estado – SEACE realizó el procesamiento de la información correspondiente del proceso de selección, la misma que dio como resultado el Acta de la Apertura de Propuesta y Periodo de Lances.",
+          "confidence": 0.94,
+          "bbox": [
+            10,
+            370,
+            800,
+            450
+          ]
+        },
+        {
+          "component_id": "1_7",
+          "type": "text",
+          "content": "Asimismo manifiesta que en consideración a los lances realizados por los participantes, se obtiene los siguientes resultados:",
+          "confidence": 0.92,
+          "bbox": [
+            10,
+            460,
+            800,
+            480
+          ]
+        },
+        {
+          "component_id": "1_8",
+          "type": "table",
+          "content": "| Item | Proveedor | Monto |\n|------|-----------|--------|\n| Item I: Gasohol 84 Plus | ESTACION DE SERVICIOS GRIFOS MARCAVELICA S.A.C | S/. 77,000.00 |\n| Item II: Gasohol 90 Plus | ESTACION DE SERVICIOS GRIFOS MARCAVELICA S.A.C | S/. 55,700.00 |\n| Item III: DIESEL B5 | GRUPO REGA SERVICIOS SAC | S/. 48,000.00 |",
+          "confidence": 0.96,
+          "bbox": [
+            10,
+            490,
+            800,
+            580
+          ]
+        },
+        {
+          "component_id": "1_9",
+          "type": "text",
+          "content": "En consideración a lo expuesto, el Comité Especial otorga la buena pro para la adquisición de Combustible para el pool vehicular de la Gerencia Sub Regional Luciano Castillo Colonna, de acuerdo a lo siguiente:",
+          "confidence": 0.95,
+          "bbox": [
+            10,
+            590,
+            800,
+            620
+          ]
+        },
+        {
+          "component_id": "1_10",
+          "type": "table",
+          "content": "| ITEM | PROVEEDOR | CANT. | PRECIO TOTAL |\n|------|------------|--------|---------------|\n| Item I: Gasohol 84 Plus | ESTACION DE SERVICIOS GRIFOS MARCAVELICA S.A.C | 7,083.00 GLN | 77,000.00 |\n| Item II: Gasohol 90 Plus | ESTACION DE SERVICIOS GRIFOS MARCAVELICA S.A.C | 4,958.00 GLN | 55,700.00 |\n| Item III: DIESEL B5 | GRUPO REGA SERVICIOS SAC | 4,830.00 GLN | 48000 |",
+          "confidence": 0.97,
+          "bbox": [
+            10,
+            630,
+            800,
+            750
+          ]
+        }
+      ]
+    }
+  ]
+}

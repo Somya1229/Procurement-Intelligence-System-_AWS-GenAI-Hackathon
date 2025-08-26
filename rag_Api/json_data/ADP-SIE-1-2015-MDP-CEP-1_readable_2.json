@@ -1,0 +1,18 @@
+{
+  "job_id": "4890354f",
+  "filename": "ADP-SIE-1-2015-MDP-CEP-1_readable_2.pdf",
+  "compilation_time": "2025-06-13 15:12:50.795088",
+  "total_pages": 1,
+  "total_components": 0,
+  "expected_components": 8,
+  "completeness": 0.0,
+  "component_statistics": {
+    "text": 0,
+    "table": 0,
+    "image": 0,
+    "header": 0,
+    "footer": 0
+  },
+  "average_confidence": 0.0,
+  "pages": []
+}

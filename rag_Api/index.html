@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bedrock Chatbot</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background: #f9f9f9; }
+    #chatbox { height: 400px; overflow-y: scroll; border: 1px solid #ccc; padding: 10px; background: white; }
+    .user, .bot { margin-bottom: 10px; }
+    .user { color: blue; }
+    .bot { color: green; }
+    input { width: 80%; padding: 10px; }
+    button { padding: 10px; }
+  </style>
+</head>
+<body>
+
+<h2>💬 Ask Bedrock Knowledge Base</h2>
+
+<div id="chatbox"></div>
+
+<input type="text" id="queryInput" placeholder="Type your question..." />
+<button onclick="sendMessage()">Send</button>
+
+<script>
+  async function sendMessage() {
+    const input = document.getElementById("queryInput");
+    const message = input.value.trim();
+    if (!message) return;
+
+    const chatbox = document.getElementById("chatbox");
+    chatbox.innerHTML += `<div class="user"><b>You:</b> ${message}</div>`;
+    input.value = "";
+
+    try {
+      const res = await fetch("http://127.0.0.1:8000/ask", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query: message })
+      });
+      const data = await res.json();
+      chatbox.innerHTML += `<div class="bot"><b>Bot:</b> ${data.answer}</div>`;
+    } catch (err) {
+      chatbox.innerHTML += `<div class="bot"><b>Bot:</b> Error connecting to API.</div>`;
+    }
+
+    chatbox.scrollTop = chatbox.scrollHeight;
+  }
+
+  document.getElementById("queryInput").addEventListener("keypress", function(e) {
+    if (e.key === "Enter") sendMessage();
+  });
+</script>
+
+</body>
+</html>
